@@ -19,6 +19,7 @@
   "scripts": {
     "coverage": "c8 tap --disable-coverage --allow-empty-coverage test/*.js",
     "lint": "eslint \"lib/*.js\" \"test/*.js\" \"test/**/*.js\"",
+    "prepublish": "tsc",
     "publish:major": "npm version major && npm publish",
     "publish:minor": "npm version minor && npm publish",
     "publish:patch": "npm version patch && npm publish",
@@ -35,7 +36,8 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^5.0.0",
     "prettier": "^3.0.0",
-    "tap": "^21.0.1"
+    "tap": "^21.0.1",
+    "typescript": "^5.9.3"
   },
   "engines": {
     "node": ">= 18"
